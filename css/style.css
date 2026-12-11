@@ -88,11 +88,18 @@ a{color:inherit;text-decoration:none}
 @keyframes steam{0%{transform:translateY(40px) scaleX(.8);opacity:0}40%{opacity:1}100%{transform:translateY(-160px) scaleX(1.3);opacity:0}}
 
 /* ---------- ticker ---------- */
-.ticker{background:var(--yellow);border-block:3px solid var(--black);overflow:hidden;white-space:nowrap}
+.tickers{position:relative;height:150px;overflow:hidden;background:linear-gradient(var(--black) 50%,var(--red) 50%)}
+.ticker{position:absolute;left:-5%;width:110%;top:50%;overflow:hidden;white-space:nowrap;border-block:3px solid var(--black)}
+.ticker--front{background:var(--yellow);transform:translateY(-50%) rotate(-3deg);z-index:2;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.ticker--back{background:var(--black);border-color:var(--yellow);transform:translateY(-50%) rotate(2.5deg);z-index:1}
 .ticker__track{display:inline-flex;animation:ticker 28s linear infinite;padding:12px 0}
+.ticker--back .ticker__track{animation-direction:reverse;animation-duration:36s;padding:8px 0}
 .ticker span{font-family:var(--display);font-size:18px;padding:0 28px;color:var(--black)}
 .ticker span::before{content:"●";color:var(--red);margin-right:28px;font-size:12px;vertical-align:middle}
+.ticker--back span{font-family:var(--en);font-weight:900;font-size:14px;letter-spacing:.2em;color:var(--yellow)}
+.ticker--back span::before{content:"✦";color:#fff}
 @keyframes ticker{to{transform:translateX(-50%)}}
+@media (max-width:600px){.tickers{height:110px}.ticker span{font-size:15px;padding:0 18px}.ticker span::before{margin-right:18px}.ticker--front{transform:translateY(-50%) rotate(-4deg)}.ticker--front{top:40%}.ticker--back{top:66%;transform:translateY(-50%) rotate(3.5deg)}}
 
 /* ---------- section common ---------- */
 .sec{position:relative;padding:110px 0}
