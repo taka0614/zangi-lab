@@ -109,24 +109,18 @@ a{color:inherit;text-decoration:none}
 /* ---------- open news ---------- */
 .news{background:var(--red);color:#fff;position:relative;overflow:hidden}
 .news::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(0,0,0,.06) 22px 44px)}
-.news .wrap{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:64px 0}
+.news .wrap{position:relative;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:56px 0}
+.news .countdown__ttl{font-family:var(--en);font-weight:900;font-size:13px;letter-spacing:.3em;color:var(--yellow);margin:0 0 10px}
 .news__date{font-family:var(--display);font-size:clamp(34px,4.6vw,60px);line-height:1.2}
 .news__date .y{color:var(--yellow)}
 .news__date small{font-size:.5em}
 .news p{font-weight:700;margin-top:10px;font-size:16px}
-.countdown{display:flex;gap:12px;margin-top:24px}
+.countdown{display:flex;gap:12px}
 .countdown div{background:var(--black);border-radius:12px;min-width:78px;padding:10px 8px;text-align:center;border:2px solid var(--yellow)}
 .countdown b{display:block;font-family:var(--en);font-weight:900;font-size:34px;line-height:1.1;color:var(--yellow)}
 .countdown span{font-size:12px;font-weight:700;letter-spacing:.1em}
 .countdown.is-open{display:block}
 .countdown.is-open div{display:inline-block;padding:12px 28px}
-.coupon{position:relative;background:var(--cream);color:var(--ink);border-radius:18px;padding:30px 30px 26px;border:3px dashed var(--red);box-shadow:0 0 0 8px var(--cream),0 14px 30px rgba(0,0,0,.25);transform:rotate(1.5deg)}
-.coupon__label{position:absolute;top:-18px;left:24px;background:var(--black);color:var(--yellow);font-weight:900;font-size:13px;padding:5px 16px;border-radius:999px;letter-spacing:.08em}
-.coupon h3{font-family:var(--display);font-weight:400;font-size:clamp(30px,3.4vw,42px);color:var(--red);line-height:1.2}
-.coupon .sub{font-weight:900;font-size:17px;margin-top:6px}
-.coupon .sub em{font-style:normal;color:var(--red);font-size:1.3em}
-.coupon ul{list-style:none;margin-top:14px;font-size:12px;color:#555;border-top:2px dotted #ccc;padding-top:10px}
-.coupon .scissors{position:absolute;right:20px;top:-16px;width:34px;height:34px;background:var(--cream);border-radius:50%;display:grid;place-items:center}
 
 /* ---------- concept ---------- */
 .concept{overflow:hidden}
@@ -282,7 +276,7 @@ a{color:inherit;text-decoration:none}
   .hero__text{padding:0 0 60px;margin-top:-40px}
   .open-badge{width:128px;height:128px;top:calc(64px + 16px);bottom:auto;right:4%}
   .open-badge .d{font-size:32px}.open-badge .d small{font-size:15px}.open-badge .g{font-size:16px}.open-badge .w{font-size:11px}
-  .news .wrap{grid-template-columns:1fr;gap:44px}
+  .news .wrap{grid-template-columns:1fr;gap:28px}
   .concept__grid{grid-template-columns:1fr;gap:56px}
   .points{grid-template-columns:1fr;gap:30px;margin-top:60px}
   .steps{grid-template-columns:1fr}
